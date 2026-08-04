@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<!--
+  Portfólio - Cauê Ribeiro Ferreira
+-->
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Cauê Ribeiro Ferreira - Estudante de ADS" />
+  <meta name="author" content="Cauê Ribeiro Ferreira" />
+  <title>Cauê Ribeiro Ferreira | Portfólio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- menu fixo no topo, links trocam a seção visível via JavaScript -->
+  <nav class="menu-topo" role="navigation" aria-label="Menu principal">
+
+    <a href="#" class="menu-logo" data-secao="sobre">CRF</a>
+
+    <ul class="menu-links" id="menu-links" role="list">
+      <li><a href="#" class="link-menu ativo" data-secao="sobre">Sobre mim</a></li>
+      <li><a href="#" class="link-menu" data-secao="formacao">Formação</a></li>
+      <li><a href="#" class="link-menu" data-secao="portfolio">Portfólio</a></li>
+      <li><a href="#" class="link-menu" data-secao="contato">Contato</a></li>
+    </ul>
+
+    <div class="menu-controles">
+      <button id="btn-tema" aria-label="Alternar tema claro/escuro">Tema Escuro</button>
+      <!-- hamburguer só aparece no mobile -->
+      <button id="btn-menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-links">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+  </nav>
+
+  <main class="area-conteudo">
+
+    <!-- Sobre mim -->
+    <section id="sobre" class="pagina ativa" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <div class="hero-interno">
+
+          <div class="eu">  <img src="eu.png" class="eu" alt=""> </div> 
+
+          <div class="hero-conteudo">
+            <p class="hero-saudacao">Olá, seja bem-vindo ao meu portfólio</p>
+
+            <h1 class="hero-nome" id="titulo-sobre">
+              Cauê <span>Ribeiro Ferreira</span>
+            </h1>
+
+            <p class="hero-cargo">
+              Estudante de Análise e Desenvolvimento de Sistemas · São Paulo, SP
+            </p>
+
+            <p class="hero-bio">
+              Estudante de ADS com conhecimentos em programação, modelagem e análise de dados,
+              AWS e noções de Inteligência Artificial. Experiência prática com sistemas ERP,
+              e-commerce e atendimento em alto volume. Perfil analítico e organizado,
+              em busca de estágio em Desenvolvimento de Software, Análise de Dados ou
+              Segurança da Informação.
+            </p>
+
+            <div class="hero-tags">
+              <span class="etiqueta">Programação</span>
+              <span class="etiqueta">Análise de Dados</span>
+              <span class="etiqueta">Cloud Computing</span>
+              <span class="etiqueta">Inteligência Artificial</span>
+              <span class="etiqueta">Games</span>
+              <span class="etiqueta">Tecnologia</span>
+            </div>
+
+            <div class="hero-links">
+              <a href="https://linkedin.com/in/ribeiroferreiracaue" target="_blank" rel="noopener noreferrer" class="btn btn-primario">LinkedIn</a>
+              <a href="https://github.com/Caue2002" target="_blank" rel="noopener noreferrer" class="btn btn-contorno">GitHub</a>
+              <a href="mailto:caueribeiroferreira@gmail.com" class="btn btn-contorno">E-mail</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Formação -->
+    <section id="formacao" class="pagina" aria-labelledby="titulo-formacao">
+      <div class="container">
+
+        <div class="cabecalho-secao">
+          <span class="secao-eyebrow">Trajetória acadêmica</span>
+          <h2 class="secao-titulo" id="titulo-formacao">Formação</h2>
+          <div class="secao-linha" aria-hidden="true"></div>
+        </div>
+
+        <h3 class="subtitulo">Educação</h3>
+
+        <article class="card-educacao">
+          <div class="edu-corpo">
+            <p class="edu-curso">Tecnólogo em Análise e Desenvolvimento de Sistemas</p>
+            <p class="edu-instituicao">Faculdade Uninter</p>
+            <p class="edu-periodo">Início: julho/2025 · Conclusão prevista: dezembro/2027</p>
+          </div>
+        </article>
+
+        <article class="card-educacao">
+          <div class="edu-corpo">
+            <p class="edu-curso">Ensino Médio Completo</p>
+            <p class="edu-instituicao">E.E. Jardim Aracati II</p>
+            <p class="edu-periodo">Concluído em: 2023</p>
+          </div>
+        </article>
+
+        <h3 class="subtitulo">Competências Técnicas</h3>
+
+        <div class="grade-habilidades" role="list">
+
+          <div class="card-habilidade" role="listitem">
+            <p class="habilidade-titulo">Linguagens</p>
+            <div class="habilidade-tags">
+              <span class="etiqueta">Python</span>
+              <span class="etiqueta">Java</span>
+              <span class="etiqueta">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="card-habilidade" role="listitem">
+            <p class="habilidade-titulo">Desenvolvimento Web</p>
+            <div class="habilidade-tags">
+              <span class="etiqueta">HTML5</span>
+              <span class="etiqueta">CSS3</span>
+            </div>
+          </div>
+
+          <div class="card-habilidade" role="listitem">
+            <p class="habilidade-titulo">Banco de Dados</p>
+            <div class="habilidade-tags">
+              <span class="etiqueta">MySQL</span>
+              <span class="etiqueta">MySQL Workbench</span>
+              <span class="etiqueta">SQL</span>
+            </div>
+          </div>
+
+          <div class="card-habilidade" role="listitem">
+            <p class="habilidade-titulo">Análise de Dados</p>
+            <div class="habilidade-tags">
+              <span class="etiqueta">Excel</span>
+              <span class="etiqueta">Power BI</span>
+            </div>
+          </div>
+
+          <div class="card-habilidade" role="listitem">
+            <p class="habilidade-titulo">Cloud Computing</p>
+            <div class="habilidade-tags">
+              <span class="etiqueta">AWS</span>
+            </div>
+          </div>
+
+          <div class="card-habilidade" role="listitem">
+            <p class="habilidade-titulo">Ferramentas</p>
+            <div class="habilidade-tags">
+              <span class="etiqueta">GitHub</span>
+              <span class="etiqueta">Figma</span>
+              <span class="etiqueta">Canva</span>
+              <span class="etiqueta">Bling</span>
+              <span class="etiqueta">Trello</span>
+            </div>
+          </div>
+
+        </div>
+
+        <h3 class="subtitulo">Idiomas</h3>
+
+        <div class="card-idioma">
+          <p class="idioma-nome">Inglês</p>
+          <p class="idioma-nivel">Básico (em desenvolvimento)</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Seção: Portfólio -->
+    <section id="portfolio" class="pagina" aria-labelledby="titulo-portfolio">
+      <div class="container">
+
+        <div class="cabecalho-secao">
+          <span class="secao-eyebrow">O que já desenvolvi</span>
+          <h2 class="secao-titulo" id="titulo-portfolio">Portfólio</h2>
+          <div class="secao-linha" aria-hidden="true"></div>
+        </div>
+
+        <h3 class="subtitulo">Projetos</h3>
+
+        <div class="grade-projetos">
+
+          <article class="card-projeto">
+            <h3 class="projeto-titulo">Integração de Linguagens</h3>
+            <p class="projeto-descricao">
+              Projeto demonstrando integração entre múltiplas linguagens de programação,
+              com foco em comunicação entre sistemas, manipulação de dados e versionamento com GitHub.
+            </p>
+            <div class="projeto-tecnologias">
+              <span class="etiqueta-tech">Python</span>
+              <span class="etiqueta-tech">Java</span>
+              <span class="etiqueta-tech">JavaScript</span>
+              <span class="etiqueta-tech">GitHub</span>
+            </div>
+            <a href="https://caue2002.github.io/Integracao-de-linguagens/" target="_blank" rel="noopener noreferrer" class="projeto-link">Ver projeto →</a>
+          </article>
+
+          <article class="card-projeto">
+            <h3 class="projeto-titulo">Currículo Interativo Game</h3>
+            <p class="projeto-descricao">
+              Currículo apresentado em formato de jogo interativo, combinando criatividade e
+              tecnologia para mostrar experiências e habilidades de forma dinâmica.
+            </p>
+            <div class="projeto-tecnologias">
+              <span class="etiqueta-tech">HTML5</span>
+              <span class="etiqueta-tech">CSS3</span>
+              <span class="etiqueta-tech">JavaScript</span>
+              <span class="etiqueta-tech">GitHub Pages</span>
+            </div>
+            <a href="https://caue2002.github.io/Curriculo-Interativo_Game/" target="_blank" rel="noopener noreferrer" class="projeto-link">Ver projeto →</a>
+          </article>
+
+          <article class="card-projeto">
+            <h3 class="projeto-titulo">Card Pessoal</h3>
+            <p class="projeto-descricao">
+              .Card pessoal desenvolvido com HTML, CSS e JavaScript, 
+              apresentando perfil profissional, habilidades e interesses em uma interface responsiva, moderna e interativa.
+            </p>
+            <div class="projeto-tecnologias">
+              <span class="etiqueta-tech">HTML</span>
+              <span class="etiqueta-tech">CSS</span>
+              <span class="etiqueta-tech">JavaScript</span>
+            </div>
+            <!-- projeto acadêmico sem deploy -->
+            <span class="projeto-link sem-link">Projeto Acadêmico</span>
+            <a href="https://caue2002.github.io/Portifolio_Git/" target="_blank" rel="noopener noreferrer" class="projeto-link">Ver projeto →</a>
+          </article>
+
+        </div>
+
+        <h3 class="subtitulo">Experiência Profissional</h3>
+
+        <div class="lista-experiencias">
+
+          <article class="card-experiencia">
+            <div class="exp-cabecalho">
+              <p class="exp-empresa">Hairline Cabelos e Acessórios LTDA</p>
+              <span class="exp-periodo">mar/2024 – nov/2024</span>
+            </div>
+            <p class="exp-cargo">Assistente de Vendas e Operações</p>
+            <ul class="exp-atividades">
+              <li>Operação de sistema ERP (Bling) para cadastro e controle de produtos e estoque</li>
+              <li>Gestão de vendas em plataformas digitais (Mercado Livre e Shopee)</li>
+              <li>Atendimento de alto volume (100+ clientes/dia)</li>
+              <li>Apoio em processos de e-commerce, logística e fluxo de pedidos</li>
+            </ul>
+          </article>
+
+          <article class="card-experiencia">
+            <div class="exp-cabecalho">
+              <p class="exp-empresa">Novaes Auto Pecas LTDA</p>
+              <span class="exp-periodo">Maio/2026 </span>
+            </div>
+            <p class="exp-cargo">Auxiliar E-commerce</p>
+            <ul class="exp-atividades">
+              <li>Gestão e Criação de Anúncios para plataformas KarketPlace</li>
+              <li>Qualidade e Perfermoce da Conta</li>
+              <li>Gestão das Fotografias e Videos dos produtos</li>
+            </ul>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Seção: Contato -->
+    <section id="contato" class="pagina" aria-labelledby="titulo-contato">
+      <div class="container">
+
+        <div class="cabecalho-secao">
+          <span class="secao-eyebrow">Vamos conversar</span>
+          <h2 class="secao-titulo" id="titulo-contato">Contato</h2>
+          <div class="secao-linha" aria-hidden="true"></div>
+        </div>
+
+        <div class="layout-contato">
+
+          <div class="info-contato">
+            <h3 class="info-contato-titulo">Informações</h3>
+            <div class="lista-contato">
+
+              <div class="item-contato">
+                <div class="item-contato-texto">
+                  <strong>E-mail</strong><br />
+                  <a href="mailto:caueribeiroferreira@gmail.com">caueribeiroferreira@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="item-contato">
+                <div class="item-contato-texto">
+                  <strong>Telefone</strong><br />
+                  (11) 91422-2424
+                </div>
+              </div>
+
+              <div class="item-contato">
+                <div class="item-contato-texto">
+                  <strong>Localização</strong><br />
+                  São Paulo – SP
+                </div>
+              </div>
+
+              <div class="item-contato">
+                <div class="item-contato-texto">
+                  <strong>LinkedIn</strong><br />
+                  <a href="https://linkedin.com/in/ribeiroferreiracaue" target="_blank" rel="noopener noreferrer">
+                    linkedin.com/in/ribeiroferreiracaue
+                  </a>
+                </div>
+              </div>
+
+              <div class="item-contato">
+                <div class="item-contato-texto">
+                  <strong>GitHub</strong><br />
+                  <a href="https://github.com/Caue2002" target="_blank" rel="noopener noreferrer">
+                    github.com/Caue2002
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- formulário com validação feita no script.js -->
+          <div class="caixa-formulario" role="region" aria-label="Formulário de contato">
+            <h3 class="formulario-titulo">Envie uma mensagem</h3>
+
+            <!-- novalidate porque a validação é manual no JS -->
+            <form id="formulario-contato" novalidate>
+
+              <div class="grupo-campo">
+                <label for="campo-nome">Nome *</label>
+                <input type="text" id="campo-nome" name="nome" placeholder="Seu nome completo" autocomplete="name" aria-required="true" />
+                <span class="erro-campo" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="grupo-campo">
+                <label for="campo-email">E-mail *</label>
+                <input type="email" id="campo-email" name="email" placeholder="seu@email.com" autocomplete="email" aria-required="true" />
+                <span class="erro-campo" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="grupo-campo">
+                <label for="campo-mensagem">Mensagem *</label>
+                <textarea id="campo-mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..." aria-required="true"></textarea>
+                <span class="erro-campo" role="alert" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primario btn-enviar">Enviar mensagem</button>
+
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer role="contentinfo">
+    <p class="rodape-texto">
+      Desenvolvido por <span>Cauê Ribeiro Ferreira</span> · 2026 · HTML5 | CSS3 | JavaScript
+    </p>
+  </footer>
+
+
+  <!-- modal que aparece após envio do formulário -->
+  <div class="modal-fundo" id="modal-fundo" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" aria-describedby="modal-descricao">
+    <div class="modal-caixa">
+      <h2 class="modal-titulo" id="modal-titulo">Mensagem enviada!</h2>
+      <p class="modal-texto" id="modal-descricao">
+        Obrigado pelo contato, <strong>sua mensagem foi enviada com sucesso!</strong><br />
+        Retornarei em breve.
+      </p>
+      <button id="btn-fechar-modal" class="btn btn-primario">Fechar</button>
+    </div>
+  </div>
+
+  <!-- script no fim do body para o DOM já estar carregado -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
