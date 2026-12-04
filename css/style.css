@@ -220,8 +220,8 @@ body {
   border-bottom: 1px solid var(--borda);
 }
 
-/* garante centralização vertical na seção sobre mim */
-#sobre {
+/* garante centralização vertical nas seções sobre mim e contato */
+#sobre, #contato {
   align-items: center;
 }
 
