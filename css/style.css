@@ -944,6 +944,118 @@ body::after {
   letter-spacing: 1px;
 }
 
+/* pill de status pulsante */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #4ade80;
+  background: rgba(74, 222, 128, 0.08);
+  border: 1px solid rgba(74, 222, 128, 0.3);
+  padding: 0.3rem 0.85rem;
+  border-radius: 30px;
+  margin-bottom: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 10px #4ade80;
+  animation: pulsar 1.8s ease-in-out infinite;
+}
+
+@keyframes pulsar {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: 0.4; transform: scale(0.8); }
+}
+
+/* cursor do texto digitado */
+.cursor-piscante {
+  color: var(--destaque);
+  animation: piscar 0.9s step-end infinite;
+  font-weight: 400;
+}
+
+@keyframes piscar {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0; }
+}
+
+/* entrada animada dos elementos ao trocar de seção */
+.pagina.ativa .container > * {
+  animation: entrar 0.5s ease both;
+}
+
+.pagina.ativa .container > *:nth-child(2) { animation-delay: 0.06s; }
+.pagina.ativa .container > *:nth-child(3) { animation-delay: 0.12s; }
+.pagina.ativa .container > *:nth-child(4) { animation-delay: 0.18s; }
+.pagina.ativa .container > *:nth-child(5) { animation-delay: 0.24s; }
+.pagina.ativa .container > *:nth-child(n+6) { animation-delay: 0.3s; }
+
+@keyframes entrar {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* cards de projeto com tilt 3D e reflexo seguindo o mouse */
+.card-projeto {
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transform-style: preserve-3d;
+  transition: transform 0.15s ease-out, box-shadow 0.25s ease, border-color 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-projeto::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    300px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(56, 189, 248, 0.12),
+    transparent 60%
+  );
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+}
+
+.card-projeto:hover::after { opacity: 1; }
+
+/* borda de gradiente animada no projeto destaque */
+.card-projeto.destaque-projeto {
+  border: none;
+}
+
+.card-projeto.destaque-projeto::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: 14px;
+  padding: 1px;
+  background: conic-gradient(from var(--angulo, 0deg), #38bdf8, #8b5cf6, #f472b6, #38bdf8);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  animation: girar-borda 4s linear infinite;
+  pointer-events: none;
+}
+
+@property --angulo {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes girar-borda {
+  to { --angulo: 360deg; }
+}
+
 /* inputs com foco neon */
 .grupo-campo input:focus,
 .grupo-campo textarea:focus {

@@ -78,6 +78,49 @@ btnMenu.addEventListener('click', () => {
 });
 
 
+// ===== efeitos futuristas =====
+
+// texto digitado no hero - alterna entre frases de cargo
+const frasesCargo = [
+  'Desenvolvedor Fullstack · Sistemas com IA Generativa · São Paulo, SP',
+  'Spring Boot · React · Node.js · IA Generativa',
+  'Agentes de IA · RAG · Tool Calling · Voz',
+  'APIs Inteligentes · Arquitetura Limpa · Cloud'
+];
+const elDigitado = document.getElementById('texto-digitado');
+let indiceFrase = 0, posLetra = 0, apagando = false;
+
+function digitar() {
+  const frase = frasesCargo[indiceFrase];
+  if (!apagando) {
+    elDigitado.textContent = frase.slice(0, ++posLetra);
+    if (posLetra === frase.length) { apagando = true; return setTimeout(digitar, 2200); }
+    return setTimeout(digitar, 45 + Math.random() * 40);
+  }
+  elDigitado.textContent = frase.slice(0, --posLetra);
+  if (posLetra === 0) { apagando = false; indiceFrase = (indiceFrase + 1) % frasesCargo.length; }
+  setTimeout(digitar, 22);
+}
+digitar();
+
+// tilt 3D nos cards de projeto - seguem o mouse
+const cardsProjeto = document.querySelectorAll('.card-projeto');
+cardsProjeto.forEach(card => {
+  card.addEventListener('pointermove', (e) => {
+    const r = card.getBoundingClientRect();
+    const px = (e.clientX - r.left) / r.width - 0.5;
+    const py = (e.clientY - r.top) / r.height - 0.5;
+    card.style.setProperty('--rx', `${-py * 8}deg`);
+    card.style.setProperty('--ry', `${px * 10}deg`);
+    card.style.setProperty('--mx', `${(px + 0.5) * 100}%`);
+    card.style.setProperty('--my', `${(py + 0.5) * 100}%`);
+  });
+  card.addEventListener('pointerleave', () => {
+    card.style.setProperty('--rx', '0deg');
+    card.style.setProperty('--ry', '0deg');
+  });
+});
+
 // validação do formulário de contato
 function mostrarErro(input, mensagem) {
   input.classList.add('erro');
