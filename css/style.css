@@ -338,6 +338,12 @@ body {
   background: var(--destaque-hover);
 }
 
+.btn-ico {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
 .btn-contorno {
   background: transparent;
   color: var(--destaque);
