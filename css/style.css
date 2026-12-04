@@ -1,32 +1,36 @@
 /* variáveis de cor para os dois temas */
 :root {
-  --fundo-primario: #f7f8fc;
-  --fundo-secundario: #ffffff;
-  --fundo-card: #ffffff;
-  --texto-primario: #1a1e2e;
-  --texto-secundario: #4a5072;
-  --texto-suave: #7a82a0;
-  --destaque: #2563eb;
-  --destaque-hover: #1d4ed8;
-  --destaque-claro: #eff4ff;
-  --borda: #e2e6f0;
-  --sombra-card: 0 4px 24px rgba(30, 40, 80, 0.08);
-  --fundo-menu: rgba(247, 248, 252, 0.95);
-}
-
-body.tema-escuro {
-  --fundo-primario: #0f1117;
-  --fundo-secundario: #161b27;
-  --fundo-card: #1e2438;
+  --fundo-primario: #0a0e1a;
+  --fundo-secundario: #0d1226;
+  --fundo-card: #111a30;
   --texto-primario: #e8ecf7;
   --texto-secundario: #a0aabf;
   --texto-suave: #606880;
-  --destaque: #4f83f0;
-  --destaque-hover: #6b97f5;
-  --destaque-claro: #1a2340;
-  --borda: #2a3050;
-  --sombra-card: 0 4px 24px rgba(0, 0, 0, 0.3);
-  --fundo-menu: rgba(15, 17, 23, 0.97);
+  --destaque: #38bdf8;
+  --destaque-hover: #7dd3fc;
+  --destaque-2: #8b5cf6;
+  --destaque-claro: #16203a;
+  --borda: #22304f;
+  --sombra-card: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --fundo-menu: rgba(10, 14, 26, 0.92);
+  --gradiente: linear-gradient(90deg, #38bdf8, #8b5cf6, #38bdf8);
+  --glow: 0 0 24px rgba(56, 189, 248, 0.25);
+}
+
+body.tema-escuro {
+  --fundo-primario: #070b14;
+  --fundo-secundario: #0a0f1e;
+  --fundo-card: #0e1626;
+  --texto-primario: #e8ecf7;
+  --texto-secundario: #9aa5c0;
+  --texto-suave: #5a6480;
+  --destaque: #38bdf8;
+  --destaque-hover: #7dd3fc;
+  --destaque-2: #8b5cf6;
+  --destaque-claro: #131c33;
+  --borda: #1e2a45;
+  --sombra-card: 0 4px 24px rgba(0, 0, 0, 0.45);
+  --fundo-menu: rgba(7, 11, 20, 0.95);
 }
 
 /* reset básico */
@@ -168,7 +172,7 @@ body {
   padding: 3rem 2rem;
   display: flex;
   align-items: flex-start; /* conteúdo alinhado ao topo para não cortar em telas menores */
-  background-color: var(--fundo-primario);
+  background-color: color-mix(in srgb, var(--fundo-primario) 78%, transparent);
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.35s ease;
@@ -176,7 +180,7 @@ body {
 
 /* seção par tem fundo levemente diferente */
 #formacao, #contato {
-  background-color: var(--fundo-secundario);
+  background-color: color-mix(in srgb, var(--fundo-secundario) 85%, transparent);
 }
 
 /* classe que ativa a seção visível */
@@ -743,6 +747,218 @@ footer {
   color: var(--texto-secundario);
   margin-bottom: 1.75rem;
 }
+
+/* ===== camada futurista ===== */
+
+/* aurora animada de fundo */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(600px 400px at 15% 10%, rgba(56, 189, 248, 0.12), transparent 60%),
+    radial-gradient(700px 500px at 85% 80%, rgba(139, 92, 246, 0.14), transparent 60%),
+    radial-gradient(500px 400px at 70% 15%, rgba(56, 189, 248, 0.08), transparent 60%);
+  animation: aurora 14s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes aurora {
+  0%   { transform: translate(0, 0) scale(1); }
+  50%  { transform: translate(30px, -20px) scale(1.05); }
+  100% { transform: translate(-20px, 25px) scale(1.02); }
+}
+
+/* grid sutil sobre o fundo */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+  pointer-events: none;
+}
+
+/* texto com gradiente no nome e títulos */
+.hero-nome span {
+  background: var(--gradiente);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.secao-titulo {
+  background: linear-gradient(90deg, var(--texto-primario), var(--destaque));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.secao-linha {
+  background: var(--gradiente);
+  height: 3px;
+  box-shadow: var(--glow);
+}
+
+/* cards com brilho no hover */
+.card-educacao, .card-habilidade, .card-projeto, .card-experiencia,
+.card-idioma, .caixa-formulario, .card-certificacao {
+  border: 1px solid var(--borda);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card-educacao:hover, .card-habilidade:hover, .card-projeto:hover,
+.card-experiencia:hover, .card-idioma:hover, .caixa-formulario:hover,
+.card-certificacao:hover {
+  border-color: rgba(56, 189, 248, 0.45);
+  box-shadow: var(--glow), var(--sombra-card);
+}
+
+.card-projeto.destaque-projeto {
+  border: 1px solid rgba(139, 92, 246, 0.55);
+  background: linear-gradient(160deg, var(--fundo-card), rgba(139, 92, 246, 0.08));
+}
+
+.card-projeto.destaque-projeto .projeto-titulo {
+  background: var(--gradiente);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.card-projeto.destaque-projeto:hover {
+  box-shadow: 0 0 32px rgba(139, 92, 246, 0.3), var(--sombra-card);
+}
+
+/* etiquetas com estilo neon */
+.etiqueta {
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  background: rgba(56, 189, 248, 0.07);
+}
+
+.etiqueta-tech {
+  border: 1px solid rgba(139, 92, 246, 0.35);
+  background: rgba(139, 92, 246, 0.1);
+}
+
+/* botões com gradiente */
+.btn-primario {
+  background: var(--gradiente);
+  background-size: 200% 100%;
+  color: #081120;
+  font-weight: 700;
+  box-shadow: var(--glow);
+  transition: background-position 0.4s ease, transform 0.15s, box-shadow 0.25s;
+}
+
+.btn-primario:hover {
+  background-position: 100% 0;
+  color: #081120;
+  box-shadow: 0 0 32px rgba(56, 189, 248, 0.45);
+}
+
+.btn-contorno {
+  border: 1.5px solid rgba(56, 189, 248, 0.6);
+  color: var(--destaque);
+  backdrop-filter: blur(4px);
+}
+
+.btn-contorno:hover {
+  background: rgba(56, 189, 248, 0.1);
+  border-color: var(--destaque);
+  box-shadow: var(--glow);
+}
+
+/* foto de perfil com anel neon */
+.eu {
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.4), var(--glow) !important;
+}
+
+/* menu com linha de gradiente embaixo */
+.menu-topo {
+  border-bottom: 1px solid var(--borda);
+}
+
+.menu-topo::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--gradiente);
+  opacity: 0.6;
+}
+
+.menu-links a.ativo {
+  color: #081120;
+  background: var(--destaque);
+  box-shadow: var(--glow);
+}
+
+.menu-links a:hover {
+  color: var(--destaque);
+  background: rgba(56, 189, 248, 0.1);
+}
+
+/* cards de certificação */
+.lista-certificacoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.card-certificacao {
+  background: var(--fundo-card);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: var(--sombra-card);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cert-cabecalho {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.cert-nome {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--texto-primario);
+}
+
+.cert-org {
+  font-size: 0.78rem;
+  color: var(--destaque-2);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* inputs com foco neon */
+.grupo-campo input:focus,
+.grupo-campo textarea:focus {
+  border-color: var(--destaque);
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15), var(--glow);
+}
+
+/* scrollbar discreta futurista */
+.pagina::-webkit-scrollbar { width: 8px; }
+.pagina::-webkit-scrollbar-track { background: transparent; }
+.pagina::-webkit-scrollbar-thumb {
+  background: rgba(56, 189, 248, 0.25);
+  border-radius: 4px;
+}
+.pagina::-webkit-scrollbar-thumb:hover { background: rgba(56, 189, 248, 0.45); }
 
 /* responsivo mobile */
 @media (max-width: 768px) {
