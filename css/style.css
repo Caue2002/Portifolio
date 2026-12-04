@@ -1,36 +1,20 @@
 /* variáveis de cor para os dois temas */
 :root {
-  --fundo-primario: #0a0e1a;
-  --fundo-secundario: #0d1226;
-  --fundo-card: #111a30;
-  --texto-primario: #e8ecf7;
-  --texto-secundario: #a0aabf;
-  --texto-suave: #606880;
-  --destaque: #38bdf8;
-  --destaque-hover: #7dd3fc;
+  --fundo-primario: #f2f5ff;
+  --fundo-secundario: #ffffff;
+  --fundo-card: #ffffff;
+  --texto-primario: #141a33;
+  --texto-secundario: #44507a;
+  --texto-suave: #7c88ab;
+  --destaque: #4f46e5;
+  --destaque-hover: #4338ca;
   --destaque-2: #8b5cf6;
-  --destaque-claro: #16203a;
-  --borda: #22304f;
-  --sombra-card: 0 4px 24px rgba(0, 0, 0, 0.35);
-  --fundo-menu: rgba(10, 14, 26, 0.92);
-  --gradiente: linear-gradient(90deg, #38bdf8, #8b5cf6, #38bdf8);
-  --glow: 0 0 24px rgba(56, 189, 248, 0.25);
-}
-
-body.tema-escuro {
-  --fundo-primario: #070b14;
-  --fundo-secundario: #0a0f1e;
-  --fundo-card: #0e1626;
-  --texto-primario: #e8ecf7;
-  --texto-secundario: #9aa5c0;
-  --texto-suave: #5a6480;
-  --destaque: #38bdf8;
-  --destaque-hover: #7dd3fc;
-  --destaque-2: #8b5cf6;
-  --destaque-claro: #131c33;
-  --borda: #1e2a45;
-  --sombra-card: 0 4px 24px rgba(0, 0, 0, 0.45);
-  --fundo-menu: rgba(7, 11, 20, 0.95);
+  --destaque-claro: #eef0ff;
+  --borda: #e2e7f7;
+  --sombra-card: 0 4px 24px rgba(40, 60, 140, 0.08);
+  --fundo-menu: rgba(255, 255, 255, 0.92);
+  --gradiente: linear-gradient(90deg, #4f46e5, #8b5cf6, #4f46e5);
+  --glow: 0 0 24px rgba(79, 70, 229, 0.18);
 }
 
 /* reset básico */
@@ -771,9 +755,9 @@ body::before {
   inset: 0;
   z-index: -2;
   background:
-    radial-gradient(600px 400px at 15% 10%, rgba(56, 189, 248, 0.12), transparent 60%),
+    radial-gradient(600px 400px at 15% 10%, rgba(79, 70, 229, 0.12), transparent 60%),
     radial-gradient(700px 500px at 85% 80%, rgba(139, 92, 246, 0.14), transparent 60%),
-    radial-gradient(500px 400px at 70% 15%, rgba(56, 189, 248, 0.08), transparent 60%);
+    radial-gradient(500px 400px at 70% 15%, rgba(79, 70, 229, 0.08), transparent 60%);
   animation: aurora 14s ease-in-out infinite alternate;
   pointer-events: none;
 }
@@ -791,8 +775,8 @@ body::after {
   inset: 0;
   z-index: -1;
   background-image:
-    linear-gradient(rgba(56, 189, 248, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+    linear-gradient(rgba(79, 70, 229, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(79, 70, 229, 0.04) 1px, transparent 1px);
   background-size: 48px 48px;
   mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
   -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
@@ -830,7 +814,7 @@ body::after {
 .card-educacao:hover, .card-habilidade:hover, .card-projeto:hover,
 .card-experiencia:hover, .card-idioma:hover, .caixa-formulario:hover,
 .card-certificacao:hover {
-  border-color: rgba(56, 189, 248, 0.45);
+  border-color: rgba(79, 70, 229, 0.45);
   box-shadow: var(--glow), var(--sombra-card);
 }
 
@@ -852,8 +836,8 @@ body::after {
 
 /* etiquetas com estilo neon */
 .etiqueta {
-  border: 1px solid rgba(56, 189, 248, 0.3);
-  background: rgba(56, 189, 248, 0.07);
+  border: 1px solid rgba(79, 70, 229, 0.3);
+  background: rgba(79, 70, 229, 0.07);
 }
 
 .etiqueta-tech {
@@ -865,7 +849,7 @@ body::after {
 .btn-primario {
   background: var(--gradiente);
   background-size: 200% 100%;
-  color: #081120;
+  color: #ffffff;
   font-weight: 700;
   box-shadow: var(--glow);
   transition: background-position 0.4s ease, transform 0.15s, box-shadow 0.25s;
@@ -873,25 +857,25 @@ body::after {
 
 .btn-primario:hover {
   background-position: 100% 0;
-  color: #081120;
-  box-shadow: 0 0 32px rgba(56, 189, 248, 0.45);
+  color: #ffffff;
+  box-shadow: 0 0 32px rgba(79, 70, 229, 0.45);
 }
 
 .btn-contorno {
-  border: 1.5px solid rgba(56, 189, 248, 0.6);
+  border: 1.5px solid rgba(79, 70, 229, 0.6);
   color: var(--destaque);
   backdrop-filter: blur(4px);
 }
 
 .btn-contorno:hover {
-  background: rgba(56, 189, 248, 0.1);
+  background: rgba(79, 70, 229, 0.1);
   border-color: var(--destaque);
   box-shadow: var(--glow);
 }
 
 /* foto de perfil com anel neon */
 .eu {
-  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.4), var(--glow) !important;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.4), var(--glow) !important;
 }
 
 /* menu com linha de gradiente embaixo */
@@ -911,14 +895,14 @@ body::after {
 }
 
 .menu-links a.ativo {
-  color: #081120;
+  color: #ffffff;
   background: var(--destaque);
   box-shadow: var(--glow);
 }
 
 .menu-links a:hover {
   color: var(--destaque);
-  background: rgba(56, 189, 248, 0.1);
+  background: rgba(79, 70, 229, 0.1);
 }
 
 /* cards de certificação */
@@ -1031,7 +1015,7 @@ body::after {
   inset: 0;
   background: radial-gradient(
     300px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(56, 189, 248, 0.12),
+    rgba(79, 70, 229, 0.12),
     transparent 60%
   );
   opacity: 0;
@@ -1158,8 +1142,8 @@ body::after {
 /* case em destaque */
 .case-destaque {
   position: relative;
-  background: linear-gradient(160deg, var(--fundo-card), rgba(56, 189, 248, 0.06));
-  border: 1px solid rgba(56, 189, 248, 0.4);
+  background: linear-gradient(160deg, var(--fundo-card), rgba(79, 70, 229, 0.06));
+  border: 1px solid rgba(79, 70, 229, 0.4);
   border-radius: 16px;
   padding: 2rem;
   margin-bottom: 2rem;
@@ -1184,8 +1168,8 @@ body::after {
   letter-spacing: 1.5px;
   text-transform: uppercase;
   color: var(--destaque);
-  background: rgba(56, 189, 248, 0.1);
-  border: 1px solid rgba(56, 189, 248, 0.35);
+  background: rgba(79, 70, 229, 0.1);
+  border: 1px solid rgba(79, 70, 229, 0.35);
   padding: 0.25rem 0.7rem;
   border-radius: 20px;
   margin-bottom: 0.9rem;
@@ -1218,7 +1202,7 @@ body::after {
 }
 
 .case-bloco {
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(20, 26, 51, 0.04);
   border: 1px solid var(--borda);
   border-radius: 10px;
   padding: 1rem 1.1rem;
@@ -1265,17 +1249,17 @@ body::after {
 .grupo-campo input:focus,
 .grupo-campo textarea:focus {
   border-color: var(--destaque);
-  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15), var(--glow);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15), var(--glow);
 }
 
 /* scrollbar discreta futurista */
 .pagina::-webkit-scrollbar { width: 8px; }
 .pagina::-webkit-scrollbar-track { background: transparent; }
 .pagina::-webkit-scrollbar-thumb {
-  background: rgba(56, 189, 248, 0.25);
+  background: rgba(79, 70, 229, 0.25);
   border-radius: 4px;
 }
-.pagina::-webkit-scrollbar-thumb:hover { background: rgba(56, 189, 248, 0.45); }
+.pagina::-webkit-scrollbar-thumb:hover { background: rgba(79, 70, 229, 0.45); }
 
 /* responsivo mobile */
 @media (max-width: 768px) {

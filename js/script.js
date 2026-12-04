@@ -1,7 +1,6 @@
 // pega todos os elementos que vão ser manipulados
 const secoes = document.querySelectorAll('.pagina');
 const linksMenu = document.querySelectorAll('.link-menu');
-const btnTema = document.getElementById('btn-tema');
 const btnMenu = document.getElementById('btn-menu');
 const menuLinks = document.getElementById('menu-links');
 const formulario = document.getElementById('formulario-contato');
@@ -39,34 +38,6 @@ linksMenu.forEach(link => {
 document.querySelector('.menu-logo').addEventListener('click', (e) => {
   e.preventDefault();
   mostrarSecao('sobre');
-});
-
-
-// tema claro/escuro - salva a preferência no localStorage
-function aplicarTema(tema) {
-  if (tema === 'escuro') {
-    document.body.classList.add('tema-escuro');
-    btnTema.textContent = 'Tema Claro';
-  } else {
-    document.body.classList.remove('tema-escuro');
-    btnTema.textContent = 'Tema Escuro';
-  }
-  localStorage.setItem('tema', tema);
-}
-
-// carrega o tema salvo ou usa a preferência do sistema
-const temaSalvo = localStorage.getItem('tema');
-if (temaSalvo) {
-  aplicarTema(temaSalvo);
-} else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-  aplicarTema('escuro');
-} else {
-  aplicarTema('claro');
-}
-
-btnTema.addEventListener('click', () => {
-  const temaAtual = document.body.classList.contains('tema-escuro') ? 'escuro' : 'claro';
-  aplicarTema(temaAtual === 'escuro' ? 'claro' : 'escuro');
 });
 
 
