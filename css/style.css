@@ -46,7 +46,7 @@ html, body {
 }
 
 body {
-  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
   background-color: var(--fundo-primario);
   color: var(--texto-primario);
   line-height: 1.6;
@@ -72,6 +72,7 @@ body {
 }
 
 .menu-logo {
+  font-family: 'Space Grotesk', sans-serif;
   font-weight: 700;
   font-size: 1.1rem;
   color: var(--destaque);
@@ -211,6 +212,7 @@ body {
 }
 
 .secao-titulo {
+  font-family: 'Space Grotesk', sans-serif;
   font-size: clamp(1.8rem, 4vw, 2.4rem);
   font-weight: 700;
   color: var(--texto-primario);
@@ -265,6 +267,7 @@ body {
 }
 
 .hero-nome {
+  font-family: 'Space Grotesk', sans-serif;
   font-size: clamp(1.8rem, 4vw, 2.8rem);
   font-weight: 700;
   color: var(--texto-primario);
@@ -342,6 +345,7 @@ body {
   width: 17px;
   height: 17px;
   flex-shrink: 0;
+  display: block;
 }
 
 .btn-contorno {
@@ -1184,6 +1188,7 @@ body::after {
 }
 
 .case-titulo {
+  font-family: 'Space Grotesk', sans-serif;
   font-size: 1.3rem;
   font-weight: 700;
   background: var(--gradiente);
