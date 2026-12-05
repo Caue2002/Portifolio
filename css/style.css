@@ -1474,3 +1474,49 @@ body::after {
 @media (max-width: 640px) {
   .grade-destaques { grid-template-columns: 1fr; }
 }
+
+/* ===== lista de repositórios ===== */
+.lista-repos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 0.6rem;
+}
+
+.repo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: var(--fundo-card);
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  padding: 0.7rem 1rem;
+  text-decoration: none;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+.repo-item:hover {
+  border-color: rgba(59, 130, 246, 0.5);
+  box-shadow: var(--glow);
+  transform: translateY(-1px);
+}
+
+.repo-nome {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--texto-primario);
+  font-family: 'Space Grotesk', monospace;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.repo-link {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--destaque);
+  white-space: nowrap;
+  transition: gap 0.2s;
+}
+
+.repo-item:hover .repo-link { text-decoration: underline; }
