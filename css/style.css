@@ -1465,7 +1465,12 @@ body::after {
   flex: 1;
 }
 
-/* responsivo: cards grandes empilham */
-@media (max-width: 900px) {
+/* seção portfólio um pouco mais larga para cards grandes */
+#portfolio .container {
+  max-width: 1080px;
+}
+
+/* responsivo: cards grandes empilham só em telas bem pequenas */
+@media (max-width: 640px) {
   .grade-destaques { grid-template-columns: 1fr; }
 }
