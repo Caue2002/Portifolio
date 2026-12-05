@@ -220,8 +220,8 @@ body {
   border-bottom: 1px solid var(--borda);
 }
 
-/* garante centralização vertical nas seções sobre mim e contato */
-#sobre, #contato {
+/* garante centralização vertical na seção sobre mim */
+#sobre {
   align-items: center;
 }
 
@@ -617,7 +617,16 @@ body {
 }
 
 .contato-redes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
   margin-bottom: 0.5rem;
+  max-width: 340px;
+}
+
+.contato-redes .btn {
+  width: 100%;
+  justify-content: center;
 }
 
 .formulario-titulo {
